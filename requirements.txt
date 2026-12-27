@@ -1,0 +1,6 @@
+# Python 3.11 with Tk support. Install only the contrib OpenCV distribution.
+mysql-connector-python>=8.4,<10
+numpy>=1.26,<3
+opencv-contrib-python>=4.10,<5
+Pillow>=10,<14
+python-dotenv>=1.0,<2
